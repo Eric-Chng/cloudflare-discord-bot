@@ -430,5 +430,9 @@
     "cosmo": {
         "tips": "- Be up close or far. be careful as the orbit can go around walls",
         "brawler_counters": "Assassins (edgar, lily, mico), long range (some maps)"
+    },
+    "vince": {
+        "tips": "- Weak to all aggro. Punish his lack of cc and low hp",
+        "brawler_counters": "Assassins (edgar, lily, mico)"
     }
 }
