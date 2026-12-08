@@ -745,5 +745,17 @@
         "gadget": "Both good, prob double jumper for faster attacks.",
         "gear": "Damage and Shield.",
         "last_updated": "Dec 8, 2026"
+    },
+    "rey": {
+        "starpower": "En Passant",
+        "gadget": "Rey Lopez, swap vs assassins",
+        "gear": "Damage and Shield.",
+        "last_updated": "Dec 8, 2026"
+    },
+    "ruby": {
+        "starpower": "Double or Nothing",
+        "gadget": "Shuffle and Cut",
+        "gear": "Damage and Shield.",
+        "last_updated": "Dec 8, 2026"
     }
 }
